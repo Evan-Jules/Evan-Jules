@@ -1,16 +1,88 @@
-## Hi there 👋
+# Hi! I'm Evan Jules
 
-<!--
-**Evan-Jules/Evan-Jules** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Data Analyst & Data Science Learner**, passionate about transforming raw data into actionable insights.
 
-Here are some ideas to get you started:
+My work focuses on **data analysis, visualization, and basic machine learning**, turning raw datasets into insights and simple predictive models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Core Expertise
+
+- Exploratory Data Analysis (EDA) & data storytelling  
+- Dashboard (Tableau, Kibana)  
+- Statistical analysis & Hypothesis testing  
+- Machine learning (regression, classification)  
+- Data Cleaning and Feature Engineering  
+- End-to-end data workflows  
+
+---
+
+## Tech Stack
+
+### Data Analytics
+- Python
+- SQL
+- pandas
+- numpy
+- matplotlib
+- seaborn
+
+### Visualization
+- Tableau
+- Kibana
+
+### Machine Learning
+- Scikit-learn
+- Regression
+- Classification
+
+### Data Engineering
+- Apache Airflow
+- Docker
+- PostgreSQL
+- Great Expectations (data validation)
+
+### Deployment
+- Streamlit
+- Hugging Face
+- Git & Github
+
+---
+
+# Featured Projects
+
+## Order Guardian — E-commerce Cancellation Risk Prediction
+
+**(Data Scientist)**
+
+🔗 [Repository Link](https://github.com/FTDS-assignment-bay/p2-final-project-ftds-051-rmt-group-001)
+
+End-to-end predictive system for identifying high-risk e-commerce orders using the Brazilian Olist dataset.
+
+### Key Components
+
+- Data pipeline orchestration using **Apache Airflow**
+- Feature engineering and **machine learning classification modeling**
+- Deployment via **Streamlit on Hugging Face Spaces**
+- **Tableau dashboard** for operational business insights
+
+---
+
+## Video Games Sales Analysis
+
+🔗 [Repository Link](https://github.com/Evan-Jules/video-game-sales-analysis)
+
+### Key Components
+
+1. Data Loading
+2. Data Cleaning
+3. Exploratory Data Analysis (EDA)
+    - Descriptive Statistic
+    - Inferential Statistic
+    - Genre Analysis
+    - Publisher Analysis
+    - Release Timing Analysis
+    - Platform Analysis
+4. Conclusion
+
+---
